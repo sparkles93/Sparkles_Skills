@@ -1,9 +1,13 @@
 # Sparkles_Skills
 A place for all to learn from an Enterprise Architect with over a decades experience. 
 
+## Available skills
+
+- [Agent release management](skills/agent-release-management/SKILL.md): Prepare, review, approve, and verify a release without bypassing gates or duplicating a deployment.
+
 ## Roadmap
 
-This is a public home for developer skills, small reference implementations, and lessons from building dependable AI workflows for Queensland businesses. It is at the roadmap stage; no code or installable skills have been released yet.
+This is a public home for developer skills, small reference implementations, and lessons from building dependable AI workflows for Queensland businesses.
 
 The first examples are planned to cover:
 
