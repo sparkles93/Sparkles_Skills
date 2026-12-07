@@ -16,3 +16,13 @@ The first examples are planned to cover:
 - **Human sign-off:** Make it clear what an agent can draft and what someone must approve before it goes out.
 
 Examples will use synthetic data. Client records, proprietary code, and private app repositories will stay private.
+
+## Sparkles Studio
+
+Sparkles Studio turns a creative brief and local recordings into an editable video project, a reviewable draft, and a finished export after independent review. It uses local HyperFrames, FFmpeg and optional Whisper transcription. Start with the [setup guide](docs/video-studio/setup.md).
+
+Open this repository in Codex and give it one request:
+
+> Use $video-production to make a 20-second Instagram Reel from the local recording and brand profile I provided. Show one complete interaction, keep the real UI legible, and give me the draft, editable source, and quality report.
+
+Codex turns that request into a creative brief and timeline, then runs the deterministic stages. Use [CLI and workflow](docs/video-studio/workflow.md) to run individual steps or resume a project. The [fictional workflow example](examples/video/README.md) runs with public-safe material.

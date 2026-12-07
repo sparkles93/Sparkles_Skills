@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "creative",
+  "type": "object",
+  "properties": {
+    "audience": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "objective": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "duration_target": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 900
+    },
+    "hook": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "narrative": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "shot_sequence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 400
+      },
+      "minItems": 0,
+      "maxItems": 120
+    },
+    "feature_callouts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 400
+      },
+      "minItems": 0,
+      "maxItems": 120
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "evidence": {
+            "type": "string",
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "text",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 100
+    },
+    "visual_treatment": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "audio_treatment": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "cta": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "social_copy": {
+      "type": "string",
+      "maxLength": 2200
+    }
+  },
+  "required": [
+    "audience",
+    "objective",
+    "duration_target",
+    "hook",
+    "narrative",
+    "shot_sequence",
+    "feature_callouts",
+    "claims",
+    "visual_treatment",
+    "audio_treatment",
+    "cta"
+  ],
+  "additionalProperties": false
+}
