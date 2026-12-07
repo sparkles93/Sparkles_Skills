@@ -5,6 +5,8 @@ A place for all to learn from an Enterprise Architect with over a decades experi
 
 - [Agent release management](skills/agent-release-management/SKILL.md): Prepare, review, approve, and verify a release without bypassing gates or duplicating a deployment.
 
+- [Sparkles MedGuard](skills/sparkles-medguard/SKILL.md): Design and review local-first clinical NLP and sensitive-text privacy boundaries with fail-closed security and synthetic-only defaults.
+
 ## Roadmap
 
 This is a public home for developer skills, small reference implementations, and lessons from building dependable AI workflows for Queensland businesses.
