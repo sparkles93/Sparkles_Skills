@@ -1,0 +1,13 @@
+{
+  "audience": "Operations leaders",
+  "objective": "Explain where a human reviewer belongs in a draft workflow.",
+  "duration_target": 12,
+  "hook": "Give every draft an owner.",
+  "narrative": "Move one fictional request from intake through a draft to a recorded human decision.",
+  "shot_sequence": ["Explain the purpose", "Show the handoff", "Give the viewer an action"],
+  "feature_callouts": [],
+  "claims": [],
+  "visual_treatment": "High-contrast editorial typography and sequential cards.",
+  "audio_treatment": "Silent presentation with optional viewer-supplied music.",
+  "cta": "Map one workflow."
+}

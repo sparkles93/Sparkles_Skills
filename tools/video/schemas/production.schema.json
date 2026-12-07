@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "production",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{0,62}$"
+    },
+    "brand": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{0,62}$"
+    },
+    "platform": {
+      "enum": [
+        "instagram",
+        "tiktok",
+        "shorts",
+        "linkedin",
+        "landscape",
+        "square",
+        "portrait"
+      ]
+    },
+    "template": {
+      "enum": [
+        "product-reveal",
+        "app-demo",
+        "enterprise-explainer",
+        "social-reel"
+      ]
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9_-]{0,62}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "maxLength": 4096
+      }
+    },
+    "desired_duration": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 900
+    },
+    "fps": {
+      "type": [
+        "string",
+        "integer",
+        "null"
+      ]
+    },
+    "audience": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "objective": {
+      "type": "string",
+      "maxLength": 300
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "brand",
+    "platform",
+    "template",
+    "author",
+    "sources",
+    "desired_duration",
+    "fps",
+    "audience",
+    "objective"
+  ],
+  "additionalProperties": false
+}

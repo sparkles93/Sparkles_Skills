@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; }
+body { font-family: system-ui, sans-serif; color: var(--ink); }
+#studio { position: relative; overflow: hidden; isolation: isolate; width: var(--w); height: var(--h); background: var(--bg); }
+.atmosphere { position: absolute; inset: 0; background:
+  radial-gradient(ellipse at 83% 26%, color-mix(in srgb, var(--surface) 90%, transparent), transparent 63%),
+  linear-gradient(140deg, var(--bg), color-mix(in srgb, var(--bg) 76%, black)); }
+.shot { position: absolute; inset: 0; display: grid; padding: var(--top) var(--right) var(--bottom) var(--left); }
+.inside { display: grid; align-items: center; width: 100%; height: 100%; position: relative; }
+.copy { min-width: 0; }
+.brand { margin: 0 0 calc(30 * var(--u)); display: flex; align-items: center; gap: calc(15 * var(--u));
+  color: var(--accent); font-size: calc(21 * var(--u)); font-weight: 720; letter-spacing: .12em; text-transform: uppercase; }
+.brand img { height: calc(47 * var(--u)); max-width: calc(122 * var(--u)); object-fit: contain; }
+.end .brand img { height: calc(70 * var(--u)); max-width: calc(170 * var(--u)); }
+.eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .16em; margin: 0 0 calc(18 * var(--u));
+  font-size: calc(19 * var(--u)); font-weight: 700; }
+h1 { margin: 0; font-size: calc(114 * var(--u)); font-weight: 680; line-height: 1.01; letter-spacing: -.056em;
+  overflow-wrap: anywhere; text-wrap: balance; }
+.body { margin: calc(24 * var(--u)) 0 0; max-width: 32ch; font-size: calc(33 * var(--u));
+  line-height: 1.35; font-weight: 440; color: color-mix(in srgb, var(--ink) 88%, var(--bg)); }
+.rule { margin: 0 0 calc(40 * var(--u)); width: calc(87 * var(--u)); height: calc(3 * var(--u)); background: var(--accent); }
+.title .inside, .end .inside { align-content: center; max-width: calc(1310 * var(--u)); }
+.end h1 { font-size: calc(94 * var(--u)); }
+.device .inside { grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); gap: calc(54 * var(--u)); }
+.device h1, .footage h1 { font-size: calc(77 * var(--u)); }
+.device .body, .footage .body { font-size: calc(29 * var(--u)); }
+.device-slot { position: relative; min-width: 0; width: 100%; height: 100%; display: grid; place-items: center; }
+.frame { position: relative; height: min(var(--device-h), 100%); width: auto; aspect-ratio: var(--screen-ratio);
+  max-width: 100%; padding: calc(10 * var(--u)); border: calc(2 * var(--u)) solid var(--device);
+  border-radius: calc(47 * var(--u)); overflow: hidden; background: #131516;
+  box-shadow: 0 calc(27 * var(--u)) calc(77 * var(--u)) #0009, inset 0 0 0 calc(2 * var(--u)) #ffffff18; }
+.android .frame { border-radius: calc(28 * var(--u)); }
+.screen { position: relative; border-radius: calc(34 * var(--u)); overflow: hidden; width: 100%; height: 100%; background: #131516; }
+.android .screen { border-radius: calc(18 * var(--u)); }
+.media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: var(--fit); }
+.footage .inside { align-content: start; grid-template-rows: 1fr auto; gap: calc(32 * var(--u)); }
+.footage .copy { max-width: 100%; }
+.footage .body { max-width: 49ch; }
+.view { overflow: hidden; position: relative; width: 100%; min-height: 0; height: 100%;
+  background: color-mix(in srgb, var(--surface) 70%, var(--bg)); border-radius: calc(20 * var(--u)); }
+.diagram .inside { align-content: center; }
+.diagram h1 { font-size: calc(75 * var(--u)); }
+.diagram .body { max-width: 48ch; }
+.stages { display: grid; grid-template-columns: repeat(var(--nodes), minmax(0, 1fr)); gap: calc(22 * var(--u));
+  position: relative; margin-top: calc(58 * var(--u)); }
+.stage { position: relative; background: color-mix(in srgb, var(--surface) 77%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--bg)); border-top: calc(3 * var(--u)) solid var(--accent);
+  border-radius: calc(13 * var(--u)); min-width: 0; padding: calc(24 * var(--u)); }
+.stage:not(:last-child)::after { content: ""; position: absolute; z-index: 1; left: 100%; top: 50%;
+  width: calc(23 * var(--u)); height: 2px; background: var(--accent); }
+.stage h2 { margin: 0; font-size: calc(27 * var(--u)); line-height: 1.06; letter-spacing: -.032em; overflow-wrap: anywhere; }
+.stage p { margin: calc(11 * var(--u)) 0 0; font-size: calc(21 * var(--u)); line-height: 1.28; overflow-wrap: anywhere; }
+.caption { position: absolute; bottom: var(--bottom); left: var(--left); right: var(--right);
+  z-index: 8; display: flex; justify-content: center; }
+.with-captions .shot { padding-bottom: calc(var(--bottom) + 116 * var(--u)); }
+.caption span { padding: calc(10 * var(--u)) calc(18 * var(--u)); border-radius: calc(10 * var(--u));
+  background: #090909; color: #fff; font-size: calc(30 * var(--u)); font-weight: 640;
+  line-height: 1.2; text-align: center; white-space: pre-line; overflow-wrap: anywhere; }
+.portrait h1 { font-size: calc(94 * var(--u)); }
+.portrait .device .inside { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr);
+  align-items: start; gap: calc(32 * var(--u)); }
+.portrait .device h1, .portrait .footage h1, .portrait .diagram h1 { font-size: calc(65 * var(--u)); }
+.portrait .device .brand { margin-bottom: calc(18 * var(--u)); }
+.portrait .device .body, .portrait .footage .body { margin-top: calc(12 * var(--u)); }
+.portrait .device-slot { min-height: 0; }
+.portrait .diagram .stages { grid-template-columns: 1fr; gap: calc(14 * var(--u)); }
+.portrait .stage { padding: calc(17 * var(--u)); }
+.portrait .stage:not(:last-child)::after { width: 2px; height: calc(15 * var(--u)); left: 50%; top: 100%; }
+.logo-plate .brand img { height: calc(70 * var(--u)); max-width: calc(150 * var(--u));
+  padding: calc(8 * var(--u)); background: var(--logo-plate); border-radius: calc(6 * var(--u)); }
+.app-demo .device .frame { box-shadow: 0 calc(16 * var(--u)) calc(48 * var(--u)) #0008; }
+.product-reveal .title h1 { max-width: 12ch; }
+.social-reel .title h1 { max-width: 13ch; }
+.social .device, .social .footage { padding-bottom: var(--media-bottom); }
+.social .footage .inside { grid-template-rows: auto minmax(0, 1fr); }
+.social .footage .copy { order: -1; }
+.social.with-captions .device, .social.with-captions .footage {
+  padding-bottom: max(var(--media-bottom), calc(var(--bottom) - 95 * var(--u))); }
+.social.product-reveal .device {
+  padding-bottom: max(calc(var(--h) * .32), var(--media-bottom)); }

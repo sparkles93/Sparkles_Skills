@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "duration": 12,
+  "allow_freeze": true,
+  "revision": 0,
+  "cover": 5,
+  "shots": [
+    {"start": 0, "duration": 3, "layout": "title", "title": "Give every draft an owner.", "body": "An illustrative workflow for operations teams."},
+    {"start": 3, "duration": 6, "layout": "diagram", "title": "One accountable handoff.", "stages": [
+      {"title": "Intake", "body": "Capture the request."},
+      {"title": "Draft", "body": "Bring the supporting evidence."},
+      {"title": "Decision", "body": "Record the reviewer's decision."}
+    ]},
+    {"start": 9, "duration": 3, "layout": "end", "title": "Map one workflow.", "body": "Start with the owner and the evidence."}
+  ]
+}
