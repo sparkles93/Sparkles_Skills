@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "duration": 12,
+  "cues": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "Here's how I plan my day.",
+      "evidence": "Opening dashboard is visible."
+    },
+    {
+      "start": 5,
+      "end": 9,
+      "text": "I can see what I've scheduled.",
+      "evidence": "Schedule screen is open."
+    }
+  ]
+}
